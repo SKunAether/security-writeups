@@ -34,7 +34,7 @@
 
 ## 版权与使用声明
 
-**Copyright © 2026 SKunAether. All rights reserved.**
+**Copyright © 2026 KunSec. All rights reserved.**
 
 本仓库为本人原创安全研究成果展示，保留全部版权。公开可读不代表授予开源许可。本仓库不采用开源许可证；除法律另有规定或取得本人事先书面授权外，不得复制、转载、修改、分发或用于商业用途。
 
@@ -42,5 +42,5 @@
 
 ## 联系方式
 
-- GitHub: [SKunAether](https://github.com/SKunAether)
+- GitHub: [KunSec](https://github.com/KunSec)
 - Email: 2820241167@qq.com

@@ -13,7 +13,7 @@
 | 发现时间 | 2026-09-02 |
 | 测试环境 | 内网网页认证业务系统，无公网入口 |
 | 提交结果 | 教育 SRC 确认有效并获得积分 |
-| 作者 | SKunAether |
+| 作者 | KunSec |
 | 修复状态 | 未在公开记录中确认 |
 
 ## 2. 背景与问题现象
@@ -60,4 +60,4 @@
 
 ---
 
-**Copyright © 2026 SKunAether. All rights reserved.** 公开版仅用于安全研究交流；使用条件见[仓库版权声明](./README.md#版权与使用声明)。
+**Copyright © 2026 KunSec. All rights reserved.** 公开版仅用于安全研究交流；使用条件见[仓库版权声明](./README.md#版权与使用声明)。
