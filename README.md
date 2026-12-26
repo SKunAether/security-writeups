@@ -1,31 +1,46 @@
-# security-writeups
-Personal security vulnerability writeups
+# Security Writeups | 安全研究报告集
 
-> ⚠️ COPYRIGHT NOTICE
-All rights reserved. No reproduction, distribution or modification is permitted without my written permission.
+> **授权安全测试 · 漏洞根因分析 · 风险评估 · 修复建议**
+>
+> 个人原创的安全研究报告合集。本仓库仅展示经过脱敏处理的公开版本，用于技术交流和个人研究成果展示。
+>
+> An independently authored collection of sanitized security assessment writeups, covering root-cause analysis, risk evaluation, and remediation recommendations.
 
-## ⚠️ Important Disclaimer
-All documents in this repository are **desensitized public versions**.
-Raw screenshots, HTTP packets, real IP addresses, domain names and other sensitive evidence will NOT be uploaded to this public repo.
-Original evidence is only shown during interview offline verification.
+## 研究方向
 
-All vulnerabilities were discovered under **official authorized security testing**.
-It is strictly prohibited to use the ideas in this document to test any unauthorized targets.
+- **Web 与业务逻辑安全：** 身份认证、业务状态一致性、访问控制。
+- **应用安全与代码审计：** 前端静态资源、敏感信息暴露、接口设计与密码学使用。
+- **授权安全测试：** 教育 SRC 与教育行业网络安全攻防演习。
 
-## Vulnerability List (All discovered independently)
-1. [教育SRC｜高危业务逻辑漏洞：宽带业务运营商状态同步缺陷](./src_broadband_vuln.md)
-- CVSS:8.2｜业务逻辑缺陷，内网认证系统
-- Submitted to Education SRC, valid and awarded points
+## 报告索引
 
-2. [省级教育攻防演习｜攻击成果脱敏报告](./exercise_attack_report.md)
-- Provincial cybersecurity drill, attack team member
-- Independently completed asset mapping, front-end code audit and API security test; 1 finding scored by judges, others submitted as clues. Team awarded Excellent Attack Team.
+| 编号 | 报告 | 研究方向 | 已有结果 |
+| --- | --- | --- | --- |
+| SW-001 | [教育 SRC：宽带认证系统业务状态同步缺陷](./src_broadband_vuln.md) | 业务逻辑、认证授权、状态一致性 | 教育 SRC 确认有效并获得积分；原报告评级高危（CVSS 8.2） |
+| SW-002 | [省级教育行业网络安全攻防演习：安全风险分析](./exercise_attack_report.md) | 前端资源泄露、接口鉴权、密码学使用 | 1 项经裁判确认计分，2 项提交研判；所在团队获评优秀攻击队 |
 
-<!-- Template for future new writeups
-3. [Vulnerability Title](./xxx_vuln.md)
-- Risk Level｜Vuln Type｜Background
-- Brief description
--->
+> **说明：** 报告结果按原始提交及演习记录区分。团队荣誉不等同于个人获奖，研判线索也不等同于已确认漏洞或计分成果。
 
-## Contact
-Email: 2820241167@qq.com
+## 报告撰写原则
+
+每篇报告尽量采用统一结构：背景与授权范围、问题现象、根因分析、风险及边界、修复建议与结论。保留实际验证结果，明确未验证或不能确认的事项，不将推测表述为已证实事实。
+
+## 授权与脱敏说明
+
+- 本仓库所收录案例均源自本人参与的授权安全测试。
+- 公开文档不包含真实目标域名、IP、机构名称、有效身份凭据、真实个人数据、原始 HTTP 报文或原始证据截图。
+- 仅在符合授权方要求的前提下，可于面试等线下场景核验原始研究记录。
+- 请勿据此对任何未经授权的系统开展测试。
+
+## 版权与使用声明
+
+**Copyright © 2026 SKunAether. All rights reserved.**
+
+本仓库为本人原创安全研究成果展示，保留全部版权。公开可读不代表授予开源许可。本仓库不采用开源许可证；除法律另有规定或取得本人事先书面授权外，不得复制、转载、修改、分发或用于商业用途。
+
+如需获得转载、引用或其他使用授权，请通过下方邮箱联系。
+
+## 联系方式
+
+- GitHub: [SKunAether](https://github.com/SKunAether)
+- Email: 2820241167@qq.com
